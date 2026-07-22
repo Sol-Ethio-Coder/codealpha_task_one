@@ -1,7 +1,16 @@
 /* =========================================================
    Shared helpers: API calls, auth state, cart (localStorage)
    ========================================================= */
-const API_BASE = '/api';
+
+// When the frontend and backend are on the SAME domain (e.g. running
+// locally with `npm start`, or both deployed together), '/api' just works.
+//
+// When the frontend is deployed separately (e.g. on Netlify) and the
+// backend lives elsewhere (e.g. on Render), set that backend's URL here.
+// Example: 'https://your-app-name.onrender.com/api'
+const REMOTE_API_URL = 'https://ecommerce-app-api-cvob.onrender.com/api';
+
+const API_BASE = REMOTE_API_URL || '/api';
 
 // ---- Auth token helpers ----
 function getToken() {
