@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Orders — The General Ledger</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate icon" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/favicon-180.png">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner container">
+    <a href="/index.html" class="brand">The General Ledger <small>Est. Catalog Co.</small></a>
+    <nav class="main-nav">
+      <a href="/index.html">Shop</a>
+      <a href="/cart.html" class="nav-cart">Cart <span class="cart-count" id="cartCount">0</span></a>
+      <span id="navUserSlot"></span>
+    </nav>
+  </div>
+</header>
+
+<main class="container" style="padding-bottom:60px;">
+  <h1 style="font-family:var(--font-display); margin:36px 0 6px;">Your orders</h1>
+  <p style="color:var(--ink-soft); margin-bottom:26px;">Every entry in your ledger, most recent first.</p>
+
+  <div id="successBanner" class="alert alert-success" style="display:none;"></div>
+  <div id="ordersList"><!-- injected --></div>
+  <div id="ordersEmpty" class="empty-state" style="display:none;">
+    <h2>No orders yet</h2>
+    <p><a href="/index.html" class="btn btn-outline" style="margin-top:10px;">Start shopping</a></p>
+  </div>
+  <div id="ordersLoggedOut" class="empty-state" style="display:none;">
+    <h2>Log in to view orders</h2>
+    <p><a href="/login.html" class="btn btn-primary" style="margin-top:10px;">Log in</a></p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">The <span>General</span> Ledger</div>
+      <p class="footer-blurb">A small-batch catalog store, entered by hand and struck through the moment it sells. Built as a demo of a full-stack cart-to-checkout flow.</p>
+    </div>
+    <div>
+      <div class="footer-heading">Shop</div>
+      <ul class="footer-links">
+        <li><a href="/index.html">All products</a></li>
+        <li><a href="/cart.html">Your cart</a></li>
+        <li><a href="/orders.html">Order history</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Account</div>
+      <ul class="footer-links">
+        <li><a href="/login.html">Log in</a></li>
+        <li><a href="/register.html">Register</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 The General Ledger. All rights reserved.</span>
+    <span class="dev-credit">Developer: <a href="https://sol-ethio-coder.netlify.app" target="_blank" rel="noopener noreferrer">Sol Ethio Coder</a></span>
+  </div>
+</footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/orders.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The General Ledger — Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate icon" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/favicon-180.png">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner container">
+    <a href="/index.html" class="brand">The General Ledger <small>Est. Catalog Co.</small></a>
+    <nav class="main-nav">
+      <a href="/index.html">Shop</a>
+      <a href="/cart.html" class="nav-cart">Cart <span class="cart-count" id="cartCount">0</span></a>
+      <span id="navUserSlot"></span>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-eyebrow">No. 01 — Current Stock</div>
+    <h1>Goods worth writing down.</h1>
+    <p>Every item here is entered in the ledger the moment it arrives, and struck through the moment it sells. Browse what's on the shelf today.</p>
+  </div>
+</section>
+
+<main class="container">
+  <div class="toolbar">
+    <input type="text" id="searchInput" placeholder="Search products…">
+    <select id="categorySelect">
+      <option value="all">All categories</option>
+    </select>
+  </div>
+
+  <div id="productGrid" class="product-grid">
+    <!-- Products injected here -->
+  </div>
+  <div id="emptyState" class="empty-state" style="display:none;">
+    <h2>Nothing matches</h2>
+    <p>Try a different search term or category.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">The <span>General</span> Ledger</div>
+      <p class="footer-blurb">A small-batch catalog store, entered by hand and struck through the moment it sells. Built as a demo of a full-stack cart-to-checkout flow.</p>
+    </div>
+    <div>
+      <div class="footer-heading">Shop</div>
+      <ul class="footer-links">
+        <li><a href="/index.html">All products</a></li>
+        <li><a href="/cart.html">Your cart</a></li>
+        <li><a href="/orders.html">Order history</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Account</div>
+      <ul class="footer-links">
+        <li><a href="/login.html">Log in</a></li>
+        <li><a href="/register.html">Register</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 The General Ledger. All rights reserved.</span>
+    <span class="dev-credit">Developer: <a href="https://sol-ethio-coder.netlify.app" target="_blank" rel="noopener noreferrer">Sol Ethio Coder</a></span>
+  </div>
+</footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/main.js"></script>
+</body>
+</html>

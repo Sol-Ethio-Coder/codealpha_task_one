@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#182635"/>
+  <rect x="4" y="4" width="56" height="56" rx="7" fill="none" stroke="#B8873D" stroke-width="2"/>
+  <text x="32" y="41" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700"
+        text-anchor="middle" fill="#EDF1EE">L</text>
+  <circle cx="47" cy="17" r="8" fill="#B8873D"/>
+  <text x="47" y="21" font-family="'Courier New', monospace" font-size="10" font-weight="700"
+        text-anchor="middle" fill="#182635">$</text>
+</svg>
